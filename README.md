@@ -36,7 +36,7 @@ Here are some of my hands-on projects:
 ## 📫 Connect with Me
 - LinkedIn: https://www.linkedin.com/in/david-mutuku  
 - Email: davidmutuku018@gmail.com  
-- GitHub: github.com/David-Kioko  
+- GitHub: https://github.com/David-Kioko 
 
 ---
 
